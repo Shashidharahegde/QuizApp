@@ -1,8 +1,9 @@
 import React from 'react'
+import QnADispaly from './components/QnADisplay'
 
 function App() {
   return (
-    <div>App</div>
+    <QnADispaly />
   )
 }
 
