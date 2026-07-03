@@ -25,7 +25,7 @@ export default function QnADispaly() {
         What is the capital of India
       </div>
       <div className="pl-4 text-xl">
-      <input type="radio" /> Delhi
+      <input type="radio" /> ben
       
       </div>
             <div className="flex  pt-4">
