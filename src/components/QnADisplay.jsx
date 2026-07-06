@@ -28,7 +28,7 @@ export default function QnADispaly() {
       <input type="radio" /> ben
       
       </div>
-            <div className="flex  pt-4">
+            <div className="flex  pt-3">
               
             </div>
           </div>
